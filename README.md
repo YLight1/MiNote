@@ -1,4 +1,4 @@
-# MyNote
+# MiNote
 #### Video Demo:<https://youtu.be/MfLUKuyHH7A>
 #### Description:
 MiNote is a simple yet functional command-line program that allows users to write their own notes,edit them, and create structured “Activities Lists” (to-do lists) that can help inspire productivity and goal achievement.The application is designed to make note-taking quick and easy through a clear and minimal interface that runs entirely in the terminal.
